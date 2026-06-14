@@ -566,10 +566,10 @@ External Recall     : 0.9380
 - [x] ResNet50 RSNA external validation
 - [x] TorchXRayVision candidate model training
 - [x] TorchXRayVision RSNA external validation
-- [ ] 3 random seed experiments
-- [ ] Bootstrap 95% Confidence Interval
-- [ ] Grad-CAM visualization
-- [ ] Final domain shift analysis report
+- [x] 3 random seed experiments
+- [x] Bootstrap 95% Confidence Interval
+- [x] Grad-CAM visualization
+- [x] Final domain shift analysis report
 
 ---
 
